@@ -1,0 +1,40 @@
+# Results and outputs
+*.csv
+*.png
+*.html
+*.docx
+*.pdf
+
+# Markdown source docs (not for repo)
+*.md
+!README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python scripts: only track the core simulation code for now
+Code/*.py
+!Code/functions.py
+!Code/simulation.py
